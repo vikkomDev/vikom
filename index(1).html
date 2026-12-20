@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vikom — Ship before they start.</title>
+<meta name="description" content="Vikom. Building in public. Coming soon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 12 L26 44 L44 12' fill='none' stroke='%230A0A0A' stroke-width='8' stroke-linejoin='miter' stroke-linecap='square'/%3E%3Crect x='46' y='48' width='14' height='6' fill='%232B50FF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    background-color:#fff;
+    background-image:linear-gradient(#F1F1F3 1px,transparent 1px),linear-gradient(90deg,#F1F1F3 1px,transparent 1px);
+    background-size:48px 48px;
+    color:#0A0A0A;font-family:'JetBrains Mono',monospace;
+    display:flex;flex-direction:column;min-height:100vh;
+  }
+  main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:48px 24px;text-align:center}
+  .lockup{display:flex;align-items:center;gap:18px}
+  .lockup svg{width:clamp(56px,10vw,96px);height:auto}
+  .word{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(56px,11vw,120px);letter-spacing:-.05em;line-height:1}
+  h1{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,4vw,40px);letter-spacing:-.03em}
+  h1 span{color:#2B50FF}
+  p{margin:0;color:#52525B;font-size:16px}
+  .cursor{display:inline-block;width:.6em;height:.15em;background:#2B50FF;vertical-align:baseline;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+  footer{padding:24px;text-align:center;color:#71717A;font-size:13px;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<main>
+  <div class="lockup" aria-label="Vikom">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12 L26 44 L44 12" fill="none" stroke="#0A0A0A" stroke-width="8" stroke-linejoin="miter" stroke-linecap="square"/><rect x="46" y="48" width="14" height="6" fill="#2B50FF"/></svg>
+    <span class="word">vikom</span>
+  </div>
+  <h1>Ship before they start<span>.</span></h1>
+  <p>~/vikom $ building <span class="cursor"></span></p>
+</main>
+<footer>COMING SOON · © 2026 VIKOM</footer>
+</body>
+</html>
